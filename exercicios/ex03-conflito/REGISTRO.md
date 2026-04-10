@@ -1,0 +1,1 @@
+O conflito foi resolvido manualmente.
